@@ -1,0 +1,281 @@
+
+/* =====================================
+   1. VARIABLES DEL DESIGN SYSTEM
+===================================== */
+
+:root {
+    --color-primary: #237A57;
+    --color-secondary: #315B78;
+    --color-danger: #D94343;
+    --color-success: #269B62;
+    --color-warning: #E9A23B;
+    --color-info: #3486C5;
+
+    --color-background: #F4F7F5;
+    --color-white: #FFFFFF;
+    --color-text: #263238;
+    --color-border: #DCE4DF;
+
+    --font-main: Arial, Helvetica, sans-serif;
+
+    --radius: 10px;
+    --shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* =====================================
+   2. CONFIGURACIÓN GENERAL
+===================================== */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-main);
+    background-color: var(--color-background);
+    color: var(--color-text);
+    line-height: 1.6;
+}
+
+.header {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.header h1 {
+    margin-bottom: 8px;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+/* =====================================
+   3. SECCIONES
+===================================== */
+
+.section {
+    background-color: var(--color-white);
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+}
+
+.section h2 {
+    color: var(--color-primary);
+    margin-bottom: 10px;
+}
+
+.section > p {
+    margin-bottom: 20px;
+}
+
+/* =====================================
+   4. BOTONES
+===================================== */
+
+.component-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+    margin-top: 15px;
+}
+
+.btn {
+    border: none;
+    padding: 12px 20px;
+    border-radius: 7px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-primary {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+}
+
+.btn-primary:hover {
+    background-color: #18583D;
+}
+
+.btn-secondary {
+    background-color: var(--color-secondary);
+    color: var(--color-white);
+}
+
+.btn-secondary:hover {
+    background-color: #203E55;
+}
+
+.btn-danger {
+    background-color: var(--color-danger);
+    color: var(--color-white);
+}
+
+.btn-danger:hover {
+    background-color: #AE2929;
+}
+
+.btn:focus-visible {
+    outline: 3px solid var(--color-warning);
+    outline-offset: 3px;
+}
+
+/* =====================================
+   5. FORMULARIOS
+===================================== */
+
+.form-card {
+    max-width: 600px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    font-weight: bold;
+    margin-bottom: 7px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid var(--color-border);
+    border-radius: 7px;
+    font-size: 15px;
+    font-family: var(--font-main);
+    background-color: var(--color-white);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px rgba(35, 122, 87, 0.15);
+}
+
+.form-group textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+/* =====================================
+   6. TARJETAS DE ANIMALES
+===================================== */
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.animal-card {
+    background-color: var(--color-white);
+    padding: 20px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+    transition: transform 0.3s;
+}
+
+.animal-card:hover {
+    transform: translateY(-5px);
+}
+
+.animal-card h3 {
+    color: var(--color-primary);
+    margin-bottom: 10px;
+}
+
+.animal-icon {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+/* =====================================
+   7. ALERTAS Y BADGES
+===================================== */
+
+.badge {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.badge-danger {
+    background-color: #FCE2E2;
+    color: #A82222;
+}
+
+.badge-warning {
+    background-color: #FFF0D5;
+    color: #87540B;
+}
+
+.badge-success {
+    background-color: #DDF5E7;
+    color: #176B3C;
+}
+
+.badge-info {
+    background-color: #DDEEFF;
+    color: #205C91;
+}
+
+/* =====================================
+   8. PIE DE PÁGINA
+===================================== */
+
+.footer {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    text-align: center;
+    padding: 20px;
+}
+
+/* =====================================
+   9. DISEÑO RESPONSIVE
+===================================== */
+
+@media (max-width: 768px) {
+
+    .container {
+        width: 95%;
+    }
+
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .component-group {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .btn {
+        width: 100%;
+    }
+
+    .section {
+        padding: 18px;
+    }
+}
