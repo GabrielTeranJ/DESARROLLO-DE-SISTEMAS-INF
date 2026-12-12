@@ -4,16 +4,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sistema de Rescate y Adopción Animal</title>
+
+    <title>Dashboard - Sistema de Rescate Animal</title>
+
+   <link rel="stylesheet" href="ui-kit/style.css">
+
+<!-- Estilos adaptables -->
+<link rel="stylesheet" href="responsive.css">
 </head>
+
 <body>
 
-    <header>
+    <!-- ENCABEZADO -->
+    <header class="header">
         <h1>Sistema de Control de Rescate y Adopción Animal</h1>
         <p>Bienvenido a la plataforma de gestión del refugio animal</p>
     </header>
 
-    <nav aria-label="Menú principal">
+    <!-- MENÚ DE NAVEGACIÓN -->
+    <nav class="main-nav" aria-label="Menú principal">
         <ul>
             <li><a href="index.html">Inicio</a></li>
             <li><a href="reportar.html">Reportar animal</a></li>
@@ -21,43 +30,65 @@
         </ul>
     </nav>
 
-    <main>
-        <section>
+    <main class="container">
+
+        <!-- PANEL PRINCIPAL -->
+        <section class="section">
             <h2>Panel principal</h2>
+
             <p>
                 Esta plataforma permite gestionar los reportes de rescate,
                 realizar el seguimiento de los animales y administrar
-                los procesos de adopción en todo el pais.
+                los procesos de adopción en todo el país.
             </p>
         </section>
 
-        <section>
+        <!-- RESUMEN DEL REFUGIO -->
+        <section class="section">
             <h2>Resumen del refugio</h2>
 
-            <article>
-                <h3>Animales rescatados en todo el pais</h3>
-                <p>Total de animales registrados: 25</p>
-            </article>
+            <div class="card-grid dashboard-grid">
 
-            <article>
-                <h3>Animales en tratamiento</h3>
-                <p>Animales que reciben atención veterinaria: 8</p>
-            </article>
+                <article class="animal-card dashboard-card">
+                    <div class="animal-icon">🐕</div>
+                    <h3>Animales rescatados</h3>
+                    <p>Total de animales registrados:</p>
+                    <strong class="dashboard-number">25</strong>
+                    <span class="badge badge-info">Registrados</span>
+                </article>
 
-            <article>
-                <h3>Disponibles para adopción</h3>
-                <p>Animales que pueden iniciar un proceso de adopción: 10</p>
-            </article>
+                <article class="animal-card dashboard-card">
+                    <div class="animal-icon">🏥</div>
+                    <h3>En tratamiento</h3>
+                    <p>Animales que reciben atención veterinaria:</p>
+                    <strong class="dashboard-number">8</strong>
+                    <span class="badge badge-warning">En atención</span>
+                </article>
 
-            <article>
-                <h3>Animales adoptados</h3>
-                <p>Animales que ya cuentan con un nuevo hogar: 7</p>
-            </article>
+                <article class="animal-card dashboard-card">
+                    <div class="animal-icon">🏡</div>
+                    <h3>Disponibles para adopción</h3>
+                    <p>Animales que pueden iniciar un proceso de adopción:</p>
+                    <strong class="dashboard-number">10</strong>
+                    <span class="badge badge-success">Disponibles</span>
+                </article>
+
+                <article class="animal-card dashboard-card">
+                    <div class="animal-icon">❤️</div>
+                    <h3>Animales adoptados</h3>
+                    <p>Animales que ya cuentan con un nuevo hogar:</p>
+                    <strong class="dashboard-number">7</strong>
+                    <span class="badge badge-success">Adoptados</span>
+                </article>
+
+            </div>
         </section>
 
-        <section>
+        <!-- FUNCIONES DEL SISTEMA -->
+        <section class="section">
             <h2>Funciones del sistema</h2>
-            <ul>
+
+            <ul class="feature-list">
                 <li>Registrar nuevos reportes de rescate.</li>
                 <li>Clasificar los animales por especie.</li>
                 <li>Asignar voluntarios y veterinarios.</li>
@@ -66,12 +97,15 @@
                 <li>Consultar el historial de cada animal.</li>
             </ul>
         </section>
+
     </main>
 
-    <footer>
+    <!-- PIE DE PÁGINA -->
+    <footer class="footer">
         <p>Sistema de Control de Rescate y Adopción Animal</p>
         <p>Todos los derechos reservados - 2026</p>
     </footer>
 
 </body>
 </html>
+

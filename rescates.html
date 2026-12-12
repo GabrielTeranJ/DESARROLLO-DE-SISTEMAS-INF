@@ -4,8 +4,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Listado de Rescates</title>
+
+    <!-- Librería UI Kit - Actividad 5 -->
+    <link rel="stylesheet" href="ui-kit/style.css">
+
+    <!-- Diseño Responsive - Actividad 6 -->
+    <link rel="stylesheet" href="responsive.css">
 </head>
+
 <body>
 
     <header>
@@ -13,8 +21,8 @@
         <p>Consulta y seguimiento de los casos registrados</p>
     </header>
 
-    <nav aria-label="Menú principal">
-        <ul>
+    <nav class="main-nav" aria-label="Menú principal">
+        <ul class="nav-list">
             <li><a href="index.html">Inicio</a></li>
             <li><a href="reportar.html">Reportar animal</a></li>
             <li><a href="rescates.html">Casos de rescate</a></li>
@@ -22,6 +30,7 @@
     </nav>
 
     <main>
+
         <section>
             <h2>Casos registrados</h2>
 
@@ -30,60 +39,65 @@
                 animales que han ingresado al sistema.
             </p>
 
-            <table>
-                <caption>Registro de animales rescatados</caption>
+            <!-- Contenedor adaptable para la tabla -->
+            <div class="table-responsive">
 
-                <thead>
-                    <tr>
-                        <th>ID</th>
-                        <th>Nombre</th>
-                        <th>Especie</th>
-                        <th>Ubicación</th>
-                        <th>Estado</th>
-                        <th>Responsable</th>
-                    </tr>
-                </thead>
+                <table class="rescue-table">
 
-                <tbody>
-                    <tr>
-                        <td>001</td>
-                        <td>Max</td>
-                        <td>Perro</td>
-                        <td>Quito Sur</td>
-                        <td>En tratamiento</td>
-                        <td>Veterinario 1</td>
-                    </tr>
+                    <caption>Registro de animales rescatados</caption>
 
-                    <tr>
-                        <td>002</td>
-                        <td>Luna</td>
-                        <td>Gato</td>
-                        <td>Chillogallo</td>
-                        <td>Disponible para adopción</td>
-                        <td>Voluntario 1</td>
-                    </tr>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Nombre</th>
+                            <th>Especie</th>
+                            <th>Ubicación</th>
+                            <th>Estado</th>
+                            <th>Responsable</th>
+                        </tr>
+                    </thead>
 
-                    <tr>
-                        <td>003</td>
-                        <td>Rocky</td>
-                        <td>Perro</td>
-                        <td>Guamaní</td>
-                        <td>Rescatado</td>
-                        <td>Veterinario 2</td>
-                    </tr>
+                    <tbody>
+                        <tr>
+                            <td>001</td>
+                            <td>Max</td>
+                            <td>Perro</td>
+                            <td>Quito Sur</td>
+                            <td>En tratamiento</td>
+                            <td>Veterinario 1</td>
+                        </tr>
 
-                    <tr>
-                        <td>004</td>
-                        <td>Michi</td>
-                        <td>Gato</td>
-                        <td>Solanda</td>
-                        <td>Adoptado</td>
-                        <td>Voluntario 2</td>
-                    </tr>
+                        <tr>
+                            <td>002</td>
+                            <td>Luna</td>
+                            <td>Gato</td>
+                            <td>Chillogallo</td>
+                            <td>Disponible para adopción</td>
+                            <td>Voluntario 1</td>
+                        </tr>
 
-                </tbody>
-            </table>
+                        <tr>
+                            <td>003</td>
+                            <td>Rocky</td>
+                            <td>Perro</td>
+                            <td>Guamaní</td>
+                            <td>Rescatado</td>
+                            <td>Veterinario 2</td>
+                        </tr>
 
+                        <tr>
+                            <td>004</td>
+                            <td>Michi</td>
+                            <td>Gato</td>
+                            <td>Solanda</td>
+                            <td>Adoptado</td>
+                            <td>Voluntario 2</td>
+                        </tr>
+                    </tbody>
+
+                </table>
+
+            </div>
         </section>
 
         <section>
@@ -98,6 +112,7 @@
                 <li>Cerrado</li>
             </ul>
         </section>
+
     </main>
 
     <footer>
@@ -107,3 +122,4 @@
 
 </body>
 </html>
+
